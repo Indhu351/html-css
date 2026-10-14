@@ -1,0 +1,10 @@
+body{
+    background-color: pink;
+  border: 2px solid black;
+}
+h1{
+    font-size: 18px;
+    border: inherit;
+}p{
+    border:inherit;
+}
