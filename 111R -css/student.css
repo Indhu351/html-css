@@ -1,0 +1,18 @@
+.container{
+    padding:20px;
+    background-color: yellow;
+    border:2px solid black;
+    display:flex;
+    flex-direction:column-reverse;
+    justify-content:space-evenly;
+    align-items:left;
+    gap:10px;
+}
+.box{
+    width:120px;
+    background-color:blue;
+    border:2px solid black;
+    color:aliceblue;
+    text-align: center;
+    padding: 20px;
+}

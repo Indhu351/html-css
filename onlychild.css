@@ -1,0 +1,6 @@
+p:only-child{
+    background-color: brown;
+}
+div p{
+    background-color: blue;
+}

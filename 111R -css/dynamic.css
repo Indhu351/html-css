@@ -1,0 +1,13 @@
+
+a:link{
+    background-color: red;
+}
+a:visited{
+    background-color: yellow;
+}
+a:hover{
+    background-color: blueviolet;
+}
+a:active{
+    background-color: aqua;
+}
